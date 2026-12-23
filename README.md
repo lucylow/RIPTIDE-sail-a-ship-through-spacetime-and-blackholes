@@ -1,5 +1,5 @@
 
-# RIPTIDE
+# RIPTIDE V.R.
 ## Sail a Ship Through Spacetime and Black Holes
 
 **An interactive exploration of relativistic physics, gravitational environments, and cosmic navigation.**
