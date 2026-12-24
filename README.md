@@ -19,6 +19,8 @@ The project is designed around an imaginative premise: a ship navigating the mos
 
 From distant stars and gravitational wells to the event horizon of a black hole, RIPTIDE turns abstract physical concepts into an explorable experience.
 
+![](https://github.com/lucylow/RIPTIDE-sail-a-ship-through-spacetime-and-blackholes/blob/main/RIPTIDE_%20Spacetime%20VR%20Flight%20Simulation.png?raw=true)
+
 ---
 
 # TABLE OF CONTENTS
